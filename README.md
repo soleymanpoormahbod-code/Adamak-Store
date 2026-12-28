@@ -1,0 +1,1 @@
+# Adamak-Store
